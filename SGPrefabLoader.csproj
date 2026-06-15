@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- GamePath, RefRoot, DeployMod, Version and Authors come from Directory.Build.props -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>SGPrefabLoader</AssemblyName>
+    <RootNamespace>SGPrefabLoader</RootNamespace>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>$(Version)</FileVersion>
+    <!-- POCO fields are assigned by System.Text.Json via reflection. -->
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="MelonLoader"><HintPath>$(RefRoot)/net6/MelonLoader.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Runtime"><HintPath>$(RefRoot)/net6/Il2CppInterop.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(RefRoot)/net6/0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2Cppmscorlib"><HintPath>$(RefRoot)/Il2CppAssemblies/Il2Cppmscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(RefRoot)/Il2CppAssemblies/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppFishNet.Runtime"><HintPath>$(RefRoot)/Il2CppAssemblies/Il2CppFishNet.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(RefRoot)/Il2CppAssemblies/UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(RefRoot)/Il2CppAssemblies/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(RefRoot)/Il2CppAssemblies/UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- Auto-deploy the mod dll to the game's Mods folder, and seed example prefab JSON into UserData. -->
+  <Target Name="DeployMod" AfterTargets="Build" Condition="'$(DeployMod)' == 'true' and Exists('$(GamePath)')">
+    <MakeDir Directories="$(GamePath)/Mods" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GamePath)/Mods" SkipUnchangedFiles="false" />
+    <MakeDir Directories="$(GamePath)/UserData/SGPrefabLoader" />
+    <ItemGroup>
+      <SeedPrefabs Include="$(MSBuildProjectDirectory)/prefabs/*.json" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SeedPrefabs)" DestinationFolder="$(GamePath)/UserData/SGPrefabLoader" SkipUnchangedFiles="true" />
+    <Message Importance="high" Text="Deployed SGPrefabLoader.dll to $(GamePath)/Mods and seeded prefabs to $(GamePath)/UserData/SGPrefabLoader" />
+  </Target>
+
+  <ItemGroup>
+    <Content Include="Directory.Build.props" />
+  </ItemGroup>
+
+</Project>

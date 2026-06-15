@@ -1,0 +1,421 @@
+{
+  "name": "SnailCentrifuge",
+  "parent": {
+    "position": {
+      "x": 170.9931,
+      "y": 29.9942,
+      "z": 60.7816
+    },
+    "rotationEuler": {
+      "x": -0,
+      "y": 45,
+      "z": 0
+    },
+    "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "children": [
+    {
+      "name": "Rail(Clone)(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -11.75339,
+        "y": 0.31579,
+        "z": 9.52962
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 45.01253,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Speed Boost (strong)(Clone)(Clone)(Clone)",
+      "prefabName": "Speed Boost (strong)",
+      "prefabId": 100,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -10.65005,
+        "y": -0.68421,
+        "z": 8.51341
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 45.01253,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Speed Boost (strong)(Clone)(Clone)(Clone)",
+      "prefabName": "Speed Boost (strong)",
+      "prefabId": 100,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 1.49146,
+        "y": -0.68421,
+        "z": 12.66741
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 97.00563,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Speed Boost (strong)(Clone)(Clone)(Clone)",
+      "prefabName": "Speed Boost (strong)",
+      "prefabId": 100,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 13.70003,
+        "y": -0.68421,
+        "z": -0.76338
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 178.781,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Speed Boost (strong)(Clone)(Clone)(Clone)",
+      "prefabName": "Speed Boost (strong)",
+      "prefabId": 100,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 7.90004,
+        "y": -0.68421,
+        "z": -11.89473
+      },
+      "localRotationEuler": {
+        "x": 0,
+        "y": 236.063,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Speed Boost (strong)(Clone)(Clone)",
+      "prefabName": "Speed Boost (strong)",
+      "prefabId": 100,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -9.27135,
+        "y": -0.68421,
+        "z": -8.5266
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 326.6161,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Speed Boost (strong)(Clone)",
+      "prefabName": "Speed Boost (strong)",
+      "prefabId": 100,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -9.56935,
+        "y": -0.68421,
+        "z": 3.66155
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 30.40181,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -5.60169,
+        "y": 0.31579,
+        "z": 13.38992
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 70.76938,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 1.61266,
+        "y": 0.31579,
+        "z": 14.16251
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 97.00563,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 8.40743,
+        "y": 0.31579,
+        "z": 11.63924
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 123.7399,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 13.31142,
+        "y": 0.31579,
+        "z": 6.31259
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 150.9914,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 15.19707,
+        "y": 0.31579,
+        "z": -0.66925
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 178.781,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 13.57765,
+        "y": 0.31579,
+        "z": -7.70855
+      },
+      "localRotationEuler": {
+        "x": 0,
+        "y": 207.1305,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 8.78853,
+        "y": 0.31579,
+        "z": -13.10329
+      },
+      "localRotationEuler": {
+        "x": 0,
+        "y": 236.063,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": 1.98404,
+        "y": 0.31579,
+        "z": -15.46842
+      },
+      "localRotationEuler": {
+        "x": 0,
+        "y": 265.6036,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -5.08429,
+        "y": 0.31579,
+        "z": -14.13398
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 295.7786,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -10.48825,
+        "y": 0.31579,
+        "z": -9.40361
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 326.6161,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -12.6584,
+        "y": 0.31579,
+        "z": -2.57018
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 358.1465,
+        "z": 0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "name": "Rail(Clone)",
+      "prefabName": "Rail",
+      "prefabId": 35,
+      "collectionId": 0,
+      "localPosition": {
+        "x": -10.89381,
+        "y": 0.31579,
+        "z": 4.36569
+      },
+      "localRotationEuler": {
+        "x": -0,
+        "y": 30.40181,
+        "z": -0
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  ]
+}
